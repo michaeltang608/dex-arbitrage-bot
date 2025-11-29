@@ -1,0 +1,57 @@
+{
+  "CHAIN": "ETHEREUM",
+  "DEXES": ["uniswap"],
+  "PAIR_TOKENS": [
+    ["UNI", "USDT", "3000"],
+    ["UNI", "WETH", "3000"],
+    ["WETH", "USDT", "500"]
+  ],
+  "UNISWAP": {
+    "QUOTER_V3": "0x61fFE014bA17989E743c5F6cB21bF9697530B21e",
+    "FACTORY_V3": "0x1F98431c8aD98523631AE4a59f267346ea31F984",
+    "ROUTER_V3": "0xE592427A0AEce92De3Edee1F18E0157C05861564"
+  },
+  "PANCAKESWAP": {
+    "QUOTER_V3": "0xB048Bbc1Ee6b733FFfCFb9e9CeF7375518e25997",
+    "FACTORY_V3": "0x0BFbCF9fa4f9C56B0F40a671Ad40E0805A091865",
+    "ROUTER_V3": "0x1b81D678ffb9C0263b24A97847620C99d213eB14"
+  },
+  "CHAINS": {
+    "MAINNET": {
+      "RPC": "https://site1.moralis-nodes.com/eth/xxx",
+      "chainId": 1
+    }
+  },
+  "TOKENS": {
+    "USDC": {
+      "ADDRESS": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "SYMBOL": "USDC",
+      "NAME": "USD Coin",
+      "DECIMALS": 6
+    },
+    "USDT": {
+      "ADDRESS": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+      "SYMBOL": "USDT",
+      "NAME": "Tether USD",
+      "DECIMALS": 6
+    },
+    "WETH": {
+      "ADDRESS": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "SYMBOL": "WETH",
+      "NAME": "Wrapped Ether",
+      "DECIMALS": 18
+    },
+    "WBTC": {
+      "ADDRESS": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+      "SYMBOL": "WBTC",
+      "NAME": "Wrapped Bitcoin",
+      "DECIMALS": 8
+    },
+    "UNI": {
+      "ADDRESS": "0x1f9840a85d5af5bf1d1762f925bdaddc4201f984",
+      "SYMBOL": "UNI",
+      "NAME": "Uniswap",
+      "DECIMALS": 18
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "CHAIN": "Arbitrum",
+  "DEXES": ["uniswap", "pancake"],
+  "PAIR_TOKENS": [
+    ["WETH", "ARB"],
+    ["USDC", "ARB"],
+    ["USDC", "WETH"]
+  ],
+  "UNISWAP": {
+    "QUOTER_V3": "0x61fFE014bA17989E743c5F6cB21bF9697530B21e",
+    "FACTORY_V3": "0x1F98431c8aD98523631AE4a59f267346ea31F984",
+    "ROUTER_V3": "0xE592427A0AEce92De3Edee1F18E0157C05861564"
+  },
+  "PANCAKESWAP": {
+    "QUOTER_V3": "0xB048Bbc1Ee6b733FFfCFb9e9CeF7375518e25997",
+    "FACTORY_V3": "0x0BFbCF9fa4f9C56B0F40a671Ad40E0805A091865",
+    "ROUTER_V3": "0x1b81D678ffb9C0263b24A97847620C99d213eB14"
+  },
+  "CHAINS": {
+    "MAINNET": {
+      "RPC": "https://arb-mainnet.g.alchemy.com/v2/xxx",
+      "chainId": 42161
+    }
+  },
+  "TOKENS": {
+    "USDC": {
+      "ADDRESS": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
+      "SYMBOL": "USDC",
+      "NAME": "USD Coin",
+      "DECIMALS": 6
+    },
+    "USDT": {
+      "ADDRESS": "0xfd086bc7cd5c481dcc9c85ebe478a1c0b69fcbb9",
+      "SYMBOL": "USDT",
+      "NAME": "Tether USD",
+      "DECIMALS": 6
+    },
+    "ARB": {
+      "ADDRESS": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+      "SYMBOL": "ARB",
+      "NAME": "Arbitrum",
+      "DECIMALS": 18
+    },
+    "WETH": {
+      "ADDRESS": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+      "SYMBOL": "WETH",
+      "NAME": "Wrapped Ether",
+      "DECIMALS": 18
+    },
+    "WBTC": {
+      "ADDRESS": "0x2f2a2543B76A4166549F7aaB2e75Bef0aefC5B0f",
+      "SYMBOL": "WBTC",
+      "NAME": "Wrapped Bitcoin",
+      "DECIMALS": 8
+    }
+  }
+}
